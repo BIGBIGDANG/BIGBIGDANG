@@ -1,4 +1,4 @@
-## Hi there 👋, my name is Chen Mingzhi, a student in **Hangzhou Dianzi University！**
+## Hi there 👋, my name is Mingzhi Chen, a student in **Hangzhou Dianzi University！**
 - 🌱 I currently major in **Artificial Intelligence.**
 - 👯 Currently, I’m doing research on **Robotics / Embodied Intelligence / Vision-Language-Action models** with **[Liqi Yan](https://ylqi.github.io/)**.
 - 💀 I was a member of **[IMOP-Lab](https://github.com/IMOP-lab)** during *2024.10--2025.11*, focuing on **2D Computer Vision.**
