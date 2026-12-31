@@ -1,9 +1,12 @@
-## Hi there 👋, my name is Mingzhi Chen, a student in **Hangzhou Dianzi University！**
-- 🌱 I currently major in **Artificial Intelligence.**
-- 👯 Currently, I’m doing research on **Robotics / Embodied Intelligence / Vision-Language-Action models** with **[Liqi Yan](https://ylqi.github.io/)**.
-- 💀 I was a member of **[IMOP-Lab](https://github.com/IMOP-lab)** during *2024.10--2025.11*, focuing on **2D Computer Vision.**
-- 🔭 I worked on some basic experiments about Deep Learning with **[Zhou Xiaofei](https://zxforchid.github.io/index.html)** during *2025.9--2026.1*.
-- 💬 Welcome to discuss with me about *Deep Learning / Computer Vision / Robotics / World Model / Embodied Intelligence.*
-- 😊 Contact with me through my email: **[MZChen798@gmail.com](MZChen798@gmail.com).**
+## Hi there, I'm Mingzhi Chen 👋
+
+- 🎓 I'm an incoming Ph.D. student in **Mechanical Engineering** at the **University of Central Florida (UCF)**, starting in Fall 2027, where I will be advised by [Prof. Yue Wen](https://mae.ucf.edu/person/yuewen/).
+- 🌱 I'm currently pursuing my B.S. in **Artificial Intelligence** at **Hangzhou Dianzi University (HDU)**.
+- 🤖 My research interests include **Robot Learning, Wearable Robotics, Physical Human-Robot Interaction, and Embodied Intelligence**.
+- 🦾 I'm particularly interested in developing intelligent robotic systems that understand human intent, adapt to individual needs, and augment human capabilities.
+- 🔭 I currently work on dexterous manipulation and embodied intelligence with [Liqi Yan](https://ylqi.github.io/).
+- 💻 Previously, I conducted research in computer vision at [IMOP-Lab](https://github.com/IMOP-lab) and worked on deep learning with [Xiaofei Zhou](https://zxforchid.github.io/index.html).
+- 💬 Always happy to discuss robotics, machine learning, and human-machine intelligence!
+- 📫 Reach me at [MZChen798@gmail.com](mailto:MZChen798@gmail.com).
 
    <!--![My GitHub stats](https://github-readme-stats.vercel.app/api?username=BIGBIGDANG)-->
